@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Revanth Naidu Bevara</h1>
-  <img src="assets/ocean-horizon.svg" alt="Beyond the horizon — a lone figure faces the moonlit ocean" width="100%" />
+ <img src="erenyeager.webp" alt="Beyond the horizon" width="100%" />
 
   <a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1100&color=9BB8D3&center=true&vCenter=true&width=720&lines=Software+Engineering+%7C+AI+%26+Machine+Learning;Full-Stack+Development+%7C+Data+Engineering;Building+intelligent+systems+for+real-world+problems" alt="Typing introduction" /></a>
 
