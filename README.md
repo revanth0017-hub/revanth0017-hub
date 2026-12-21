@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Revanth Naidu Bevara</h1>
-  <img src="assets/horizon-banner.svg" alt="Beyond the horizon — a moonlit ocean under a midnight sky" width="100%" />
+  <img src="assets/ocean-horizon.svg" alt="Beyond the horizon — a lone figure faces the moonlit ocean" width="100%" />
 
   <a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1100&color=9BB8D3&center=true&vCenter=true&width=720&lines=Software+Engineering+%7C+AI+%26+Machine+Learning;Full-Stack+Development+%7C+Data+Engineering;Building+intelligent+systems+for+real-world+problems" alt="Typing introduction" /></a>
 
@@ -116,8 +116,7 @@ Designed responsive web interfaces and Figma prototypes for a women’s safety s
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=revanth0017-hub&hide_border=true&background=0B1118&ring=6D9FC8&fire=9BB8D3&currStreakLabel=9BB8D3&sideLabels=C8D1DA&dates=7D8B99" alt="Contribution streak" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=revanth0017-hub&bg_color=0B1118&color=C8D1DA&line=6D9FC8&point=9BB8D3&hide_border=true" alt="Contribution activity graph" />
+  <img src="https://streak-stats.demolab.com?user=revanth0017-hub&hide_border=true&background=0B1118&ring=6D9FC8&fire=9BB8D3&currStreakLabel=9BB8D3&currStreakNum=EDF2F5&sideLabels=C8D1DA&sideNums=EDF2F5&dates=9AA9B7" alt="Contribution streak" />
 </div>
 
 <div align="center">
