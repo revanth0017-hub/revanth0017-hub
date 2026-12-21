@@ -72,7 +72,7 @@ TCP/IP · DNS and DHCP · Subnetting · VLAN · Routing and switching · Windows
   <tr>
     <td width="50%" valign="top">
       <h3>NEXID</h3>
-      <img src="https://img.shields.io/badge/Digital_Identity-516A91?style=flat-square" alt="Digital identity" />
+      <img src="https://img.shields.io/badge/Digital_Identity-516A91?style=flat-square" alt="Digital identity and Full-stack development " />
       <p><strong>Digital Identity Management</strong></p>
       <p>Digital identity management with wallet-linked records, identity search, and blockchain registry verification.</p>
       <p><strong>Stack:</strong> React · TypeScript · Ethereum · Web3.js</p>
@@ -93,13 +93,7 @@ TCP/IP · DNS and DHCP · Subnetting · VLAN · Routing and switching · Windows
       <p>Automates job collection from Workday and Eightfold.ai, applies LLM-based classification and information extraction, then cleans and deduplicates listings for structured export and SQL analysis.</p>
       <p><strong>Stack:</strong> Python · SQL · LLMs · JSON · CSV</p>
     </td>
-    <td width="50%" valign="top">
-      <h3>CricketIQ</h3>
-      <img src="https://img.shields.io/badge/Multi--Agent_AI-455F87?style=flat-square" alt="Multi-agent AI" />
-      <p><strong>Multi-Agent Cricket Data Pipeline</strong></p>
-      <p>Collects live cricket commentary and transforms unstructured updates into ball-level datasets with multi-agent extraction and schema evolution for newly detected match attributes.</p>
-      <p><strong>Stack:</strong> Python · Generative AI · Multi-Agent Systems · Data Engineering</p>
-    </td>
+   
   </tr>
 </table>
 
