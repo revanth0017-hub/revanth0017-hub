@@ -8,7 +8,7 @@
 
   <p><a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&pause=1100&color=9BB8D3&center=true&vCenter=true&width=680&lines=Software+Engineering+%7C+AI+%26+Machine+Learning;Full-Stack+Development+%7C+Data+Engineering;Building+intelligent+systems+for+real-world+problems" alt="Typing introduction" /></a></p>
 
-  <p><strong>BEYOND THE HORIZON</strong><br /><sub>BUILDING WHAT COMES NEXT</sub></p>
+  <p><strong>BEYOND THE HORIZON</strong></p>
 
   <p><sub>━━━━━━━━━━━━━━━━━━━━━━ &nbsp; ✦ &nbsp; ━━━━━━━━━━━━━━━━━━━━━━</sub></p>
 
