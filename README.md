@@ -87,7 +87,7 @@ TCP/IP · DNS and DHCP · Subnetting · VLAN · Routing and switching · Windows
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>CareerCrawl</h3>
+      <h3>CareerPulse</h3>
       <img src="https://img.shields.io/badge/AI_%26_Data_Engineering-365B8C?style=flat-square" alt="AI and data engineering" />
       <p><strong>Job Market Analysis</strong></p>
       <p>Automates job collection from Workday and Eightfold.ai, applies LLM-based classification and information extraction, then cleans and deduplicates listings for structured export and SQL analysis.</p>
