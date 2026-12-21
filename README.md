@@ -1,10 +1,14 @@
 <div align="center">
+  <p><sub>SOFTWARE ENGINEERING&nbsp; · &nbsp;AI &amp; MACHINE LEARNING</sub></p>
   <h1>Revanth Naidu Bevara</h1>
- <img src="erenyeager.webp" alt="Beyond the horizon" width="100%" />
+  <p><sub>━━━━━━━━━━━━━━━━━━━━━━ &nbsp; ◇ &nbsp; ━━━━━━━━━━━━━━━━━━━━━━</sub></p>
 
-  <a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1100&color=9BB8D3&center=true&vCenter=true&width=720&lines=Software+Engineering+%7C+AI+%26+Machine+Learning;Full-Stack+Development+%7C+Data+Engineering;Building+intelligent+systems+for+real-world+problems" alt="Typing introduction" /></a>
+  <img src="erenyeager.webp" alt="Eren Yeager animated portrait" width="420" />
 
-  <p><strong>BEYOND THE HORIZON</strong></p>
+  <p><a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&pause=1100&color=9BB8D3&center=true&vCenter=true&width=680&lines=Software+Engineering+%7C+AI+%26+Machine+Learning;Full-Stack+Development+%7C+Data+Engineering;Building+intelligent+systems+for+real-world+problems" alt="Typing introduction" /></a></p>
+
+  <p><strong>BEYOND THE HORIZON</strong><br /><sub>BUILDING WHAT COMES NEXT</sub></p>
+  <p><sub>━━━━━━━━━━━━━━━━━━━━━━ &nbsp; ✦ &nbsp; ━━━━━━━━━━━━━━━━━━━━━━</sub></p>
   <p>
     <a href="https://www.linkedin.com/in/revanth-naidu-bevara/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="mailto:bevararevanthnaidu@gmail.com"><img src="https://img.shields.io/badge/Email-64748B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
