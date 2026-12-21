@@ -72,7 +72,7 @@ TCP/IP · DNS and DHCP · Subnetting · VLAN · Routing and switching · Windows
   <tr>
     <td width="50%" valign="top">
       <h3>NEXID</h3>
-      <img src="https://img.shields.io/badge/Digital identity and Full-stack development-516A91?style=flat-square" alt="Digital identity and Full-stack development" />
+      <img src="https://img.shields.io/badge/Digital_Identity_%26_Full--Stack_Development-516A91?style=flat-square" alt="Digital Identity and Full-Stack Development" />
       <p><strong>Digital Identity Management</strong></p>
       <p>Digital identity management with wallet-linked records, identity search, and blockchain registry verification.</p>
       <p><strong>Stack:</strong> React · TypeScript · Ethereum · Web3.js</p>
