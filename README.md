@@ -1,6 +1,6 @@
 <div align="center">
   <img
-    src="assets/erenyeager-banner.webp"
+    src="erenyeager.webp"
     alt="Revanth Naidu Bevara — Beyond the Horizon"
     width="100%"
   />
